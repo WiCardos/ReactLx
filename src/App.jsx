@@ -21,8 +21,8 @@ import FrontOffice from './components/layouts/FrontOffice'
 import ErrorPage from './pages/ErrorPage'
 import CoursesList from './pages/CoursesList'
 import CourseDetail from './pages/CourseDetail'
-import PrendasNatalPage from "./pages/PrendasNatalPage";
-import PrendaDetailPage from "./pages/PrendaDetailPage";
+import PrendasNatalPage from "./pages/prendasNatal/PrendasNatalPage";
+import PrendaDetailPage from "./pages/prendasNatal/PrendaDetailPage";
 
 // const routes = createBrowserRouter([
 //   { path: '/', element: <Homepage /> },
@@ -38,6 +38,7 @@ const routes = createBrowserRouter([
       { path: "/content", element: <ContentPage/> },
       { path: "/courses", element: <CoursesList/> },
       { path: "/course-detail/:name", element: <CourseDetail/> },
+      // A nova página deve usar o layout master da aplicação, com Navbar e Footer.
       { path: "/prendas", element: <PrendasNatalPage/> },
       { path: "/prendas/:id", element: <PrendaDetailPage/> },
     ]

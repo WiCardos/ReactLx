@@ -6,6 +6,7 @@
 
 .prendas-tabs {
   display: flex;
+  justify-content: center;
   gap: 0.75rem;
   margin: 1.25rem 0;
   flex-wrap: wrap;
@@ -21,6 +22,7 @@
   font-weight: 600;
 }
 
+/* O separador ativo deve ser evidenciado visualmente, por exemplo com uma cor diferente. */
 .prendas-tab.active {
   background-color: #198754;
   border-color: #198754;
@@ -54,4 +56,18 @@
 .prendas-vazio,
 .prendas-info {
   color: #555;
+}
+
+.prenda-detalhes-box {
+  border: 1px solid #495057;
+  border-radius: 10px;
+  padding: 1.25rem 1.5rem;
+  margin: 1.25rem auto;
+  max-width: 460px;
+  text-align: left;
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+.prenda-detalhes-box p {
+  margin: 0.45rem 0;
 }
