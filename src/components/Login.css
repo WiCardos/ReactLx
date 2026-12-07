@@ -59,16 +59,17 @@ fieldset {
     margin: 0;
 }
  
-.control input[type="checkbox"] {
-    display: inline-block;
-    width: auto;
-    max-width: none;
-    margin-right: 0.5rem;
-    border-radius: 0;
-    border: none;
-    background-color: transparent;
-    color: #d9e2f1;
+.control input {
+    display: block;
+    width: 100%;
+    padding: 0.5rem;
+    font-size: 1rem;
+    border-radius: 4px;
+    border: 1px solid #758a8a;
+    background-color: #869999;
+    color: #142020;
 }
+
  
 .control-error {
     color: #ffca99;
@@ -83,13 +84,30 @@ fieldset {
  
 .control-row {
     display: flex;
-    flex-wrap: wrap;
-    justify-content: flex-start;
+    flex-direction: column;
     gap: 1rem;
 }
- 
+
 .form-actions {
     display: flex;
-    justify-content: flex-end;
+    justify-content: center;
     gap: 1rem;
+}
+
+.login-form {
+    width: 90%;
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 2rem;
+    background: linear-gradient(180deg, #253c3c, #1d4949);
+    border-radius: 8px;
+    box-shadow: 0 0 16px 1px rgba(0, 0, 0, 0.5);
+}
+.login-form .control {
+    text-align: left;
+}
+
+.login-form .control input {
+    width: 100%;
+    max-width: none;
 }

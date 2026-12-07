@@ -6,6 +6,6 @@ export default function Homepage(){
         <Link to="/content">Conteúdo</Link><br />
         <Link to="/courses">Cursos</Link> <br />
         {/* Criar uma página Prendas de Natal acessível através de um link na HomePage. */}
-        <Link to="/prendas">Prendas de Natal</Link>
+        <Link to="/prendas">Prendas de Natal</Link> <br />
     </div>
 } 

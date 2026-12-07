@@ -6,19 +6,19 @@ export default function Login() {
 
   const [estaActive, setActive] = useState();
 
-  function handleClick(message){
+  function handleClick(message) {
     // console.log(message);
     // alert(message);
     setActive(message);
   }
 
   return (
-    <div>
-      <h2>Login</h2>
+    <form className="login-form">
+      <h2 className="text-center mb-3">Login</h2>
       <div className="control-row">
         <div className="control no-margin">
           <label htmlFor="email">Email</label>
-          <input />
+          <input id="email" type="email" name="email" />
         </div>
 
         <div className="control no-margin">
@@ -27,13 +27,13 @@ export default function Login() {
         </div>
       </div>
 
-      <p className="form-actions">
-
-      </p>
-      {/* <ButtonComponent isActive = {estaActive == 'active'} functionForClick={() => 
+      <div className="form-actions mt-3">
+        {/* <ButtonComponent isActive = {estaActive == 'active'} functionForClick={() => 
         handleClick('active')}> Login </ButtonComponent> */}
-      <ButtonComponent isActive = {estaActive} functionForClick={() => 
-        setActive(true)}> Login </ButtonComponent>
-    </div>
+        <ButtonComponent isActive={estaActive} functionForClick={() =>
+          setActive(true)}> Login
+        </ButtonComponent>
+      </div>
+    </form>
   );
 }
