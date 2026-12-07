@@ -1,0 +1,57 @@
+.prendas-container {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.prendas-tabs {
+  display: flex;
+  gap: 0.75rem;
+  margin: 1.25rem 0;
+  flex-wrap: wrap;
+}
+
+.prendas-tab {
+  padding: 0.6rem 1.2rem;
+  border: 1px solid #ccc;
+  background-color: #f4f4f4;
+  color: #222;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.prendas-tab.active {
+  background-color: #198754;
+  border-color: #198754;
+  color: #ffffff;
+}
+
+.prendas-lista {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.prenda-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.prenda-link {
+  display: inline-block;
+  margin-top: 0.5rem;
+  font-weight: 600;
+}
+
+.prendas-erro {
+  color: #b02a37;
+  font-weight: 600;
+}
+
+.prendas-vazio,
+.prendas-info {
+  color: #555;
+}
